@@ -35,6 +35,12 @@ git checkout md/v1.0.3
 5.編集したいページ(.mdファイル)を作成または編集します。
 
 6.サイトを生成します
+jekyllがない場合
+```
+gem install bundler jekyll
+```
+を行ってください。
+
 ```
 bundle exec jekyll clean
 bundle exec jekyll serve
